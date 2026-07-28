@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
             startActivity(intent)
         }
 
-        val btnStop = findViewById<Button>(R.id.btnStop)
+        val btnStop = findViewById<Button>(R.id.btnParar)
         btnStop.setOnClickListener {
             val distanciaKm = 2.5
             val tempoSegundos = 900L
@@ -42,8 +42,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private fun salvarCorrida(distanciaKm: Double, tempoSegundos:
-    Long) {
+    private fun salvarCorrida(distanciaKm: Double, tempoSegundos: Long) {
 
     }
 
